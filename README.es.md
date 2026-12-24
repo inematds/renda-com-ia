@@ -18,6 +18,35 @@ Tu experiencia puede orientar a un equipo de IA para organizar solicitudes, prep
 
 Descarga [el kit](renda-com-ia-kit.zip), extráelo y abre kit/COMECE-AQUI.md. Luego usa kit/visao.md, equipe.md, oferta.md y algo-seu.md. Puedes completar los documentos en un editor.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y el kit no cobra por uso. Completar las fichas y generar el mapa no cuesta nada. Para hacer la demostración con IA, usa la herramienta que ya tienes. Si es de pago, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Sugiere cómo organizar los roles de tu equipo y prepara borradores con pedidos ficticios. Esto consume el límite del plan de la IA que ya usas.
+- **⚙️ Programa, sin IA:** El generador del mapa y el verificador de la planilla se ejecutan en tu computadora con Python 3, sin internet y sin gastar IA. Su uso es opcional.
+
+## Qué incluye el kit
+
+Este kit te ayuda a transformar la experiencia que ya tienes en el diseño de una operación respaldada por IA, con roles definidos, una demostración planificada y un borrador de oferta. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Ficha de la visión (en portugués)](kit/visao.md)**: te ayuda a describir la escena de la entrega que quieres dirigir, con un ejemplo ficticio de mantenimiento.
+- **[Mapa del equipo de IA (en portugués)](kit/equipe.md)**: muestra lo que cada rol recibe, entrega y cuándo te llama, e incluye una solicitud lista para tu asistente.
+- **[Borrador de oferta (en portugués)](kit/oferta.md)**: organiza para quién es, qué incluye, qué queda fuera y cómo el cliente verifica la entrega.
+- **[Ficha de lo que sigue siendo tuyo (en portugués)](kit/algo-seu.md)**: enumera lo que puedes acumular, como método y reputación, qué evidencia guardar y qué respetar.
+- **[Plan de 30 días (en portugués)](kit/plano-30-dias.md)**: divide el primer mes en cuatro etapas y dice lo que tendrás en tus manos en cada una.
+- **[Generador del mapa en una página](scripts/montar_operacao.py)**: lee la plantilla completada, avisa lo que falta y arma una página con roles, aprobación y oferta. No ejecuta agentes.
+
+**Lo que viene incluido**
+
+- **[Guía de inicio (en portugués)](kit/COMECE-AQUI.md)**: muestra el orden de uso de las fichas y explica cómo generar el mapa en tu computadora.
+- **[Operación de ejemplo y plantilla en blanco](kit/operacao-exemplo.json)**: muestra una operación ficticia de mantenimiento ya completada; la plantilla vacía recibe tu caso.
+- **[Tabla de seis caminos](kit/caminhos.csv)**: compara seis áreas de trabajo con IA: el cuello de botella, la primera prueba, lo que necesitas tener y el límite.
+- **[Guion de conversación y ficha de hipótesis (en portugués)](kit/entrevista.md)**: incluye siete preguntas para quien vive el problema y una ficha para anotar evidencias, dudas y decisión.
+- **[Hoja de investigación y verificador](scripts/conferir.py)**: cuenta los campos completados en cada camino y señala los que faltan. No verifica si los datos son verdaderos.
+- **[Pruebas de los programas](scripts/testar_operacao.py)**: comprueban si el generador y el verificador aceptan los ejemplos y rechazan datos incompletos o incorrectos.
+
 ## Generador local opcional
 
 Con Python 3, dentro de la carpeta extraída:
